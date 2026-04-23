@@ -1,0 +1,17 @@
+[
+    {
+        "kategoria": "Dom",
+        "kwota": 3000.0,
+        "opis": "Wynajęcie mieszkania"
+    },
+    {
+        "kategoria": "Jedzenie",
+        "kwota": 800.0,
+        "opis": "Zakupy w Biedronce"
+    },
+    {
+        "kategoria": "odziez",
+        "kwota": 1000.0,
+        "opis": "nowe buty"
+    }
+]
